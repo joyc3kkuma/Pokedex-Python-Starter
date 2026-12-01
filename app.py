@@ -7,7 +7,7 @@ print(data[0])
 
 
 # Create a function that will take the data from the JSON file and you will iterate through the list of pokemon and print each pokemons name.
-def pikachu_friends(language_choice):
+def I_choose_you(language_choice):
     for pokemon in data:
         if language_choice in pokemon["name"]:
             print(pokemon["name"][language_choice])
@@ -23,7 +23,8 @@ elif language_choice == "chinese":
     languages = "chinese"
 elif language_choice == "japanese":
     languages = "japanese"
-pikachu_friends(languages)
+I_choose_you(languages)
+
 
 # Develop a function that creates a new list of pokemon based on the type the user searched for. If no pokemon was found of that type inform the user
 def poke_type():
