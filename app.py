@@ -1,7 +1,6 @@
 import json
 ## Open the JSON file of pokemon data
 pokedex = open("./pokedex.json", encoding="utf8")
-
 ## create variable "data" that represents the enitre pokedex list
 data = json.load(pokedex)
 print(data[0])
@@ -28,9 +27,7 @@ I_choose_you(languages)
 
 
 # Develop a function that creates a new list of pokemon based on the type the user searched for. If no pokemon was found of that type inform the user
-element = []
 
-<<<<<<< HEAD
 moves = open("./moves.json", encoding = "utf8")
 data_1= json.load(moves)
 
@@ -46,14 +43,7 @@ def pokemon_search():
       print(found2)
    else:
       print("not found")
-=======
-def poke_type():
-    for type in data:
-        print("Choose your type: ")
-types = input("Choose your type: ")
->>>>>>> e5860ad3a4aba20f6904a2440178d2142b7a6851
 
-#im so freakin confused
 #Develop a function to find all pokemon matching the name the user searched for. Ex. if "Char" return Charmander, Charmeleon and Charizard. Make the user aware if no pokemon was found. 
 def all_pokemon():
    found = []
